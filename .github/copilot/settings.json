@@ -1,1 +1,13 @@
-{"extraKnownMarketplaces":{},"enabledPlugins":{}}
+{
+ "extraKnownMarketplaces": {
+  "c3y4-mkt": {
+   "source": {
+    "source": "github",
+    "repo": "ngonhuy-researcher/c3y4-mkt"
+   }
+  }
+ },
+ "enabledPlugins": {
+  "c3y4-modplug@c3y4-mkt": true
+ }
+}
